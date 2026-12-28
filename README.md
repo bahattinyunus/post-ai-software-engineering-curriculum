@@ -11,6 +11,10 @@
 ![PAISE Institute Banner](./assets/img/banner.png)
 
 # 🏛️ PAISE INSTITUTE: The School of Post-AI Engineering
+
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ### "Mimari bir vizyondur; kod ise bu vizyonun otonom bir yansımasıdır."
 
 [![Admission Status](https://img.shields.io/badge/ADMISSIONS-OPEN-00FFA3?style=for-the-badge&logo=googlescholar)](./CONTRIBUTING.md)
